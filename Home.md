@@ -1,4 +1,4 @@
-先介绍下键盘的布局吧！
+# 先介绍下键盘的布局吧！
 <Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
     android:keyWidth="10%p"
     android:horizontalGap="0px"
